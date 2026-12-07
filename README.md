@@ -23,8 +23,8 @@ Created during my IT studies, this project groups practical Angular exercises in
 Use Git, npm and a Node.js version compatible with the project's Angular CLI: ^22.22.3, ^24.15.0 or >=26.0.0.
 
 ```bash
-git clone https://github.com/BluesOctopus01/AngularIntroducution.git
-cd AngularIntroducution
+git clone https://github.com/BluesOctopus01/angular-exercises.git
+cd angular-exercises
 npm ci
 npm start
 ```
