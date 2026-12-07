@@ -1,0 +1,7 @@
+@if (productService.products.hasValue()) {
+  @for (product of productService.products.value().products; track product.id) {
+    <p>{{ product.title }} - {{ product.price }} €</p>
+  } @empty {
+    <p>Aucun produit disponible</p>
+  }
+}

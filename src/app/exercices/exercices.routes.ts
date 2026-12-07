@@ -4,6 +4,7 @@ import { distancielRoutes } from './distanciel/distanciel.routes';
 import { directiveBisRoutes } from './directive-bis/directive-bis.routes';
 import { routageAngularRoutes } from './routage-angular/routage-angular.routes';
 import { Exercices } from './catalogue/exercices';
+import { serviceInjection } from './service-injection/service-injection.route';
 
 export const exercicesRoutes: Routes = [
   { path: '', component: Exercices, title: 'Mes exercices' },
@@ -11,4 +12,5 @@ export const exercicesRoutes: Routes = [
   ...distancielRoutes,
   ...directiveBisRoutes,
   ...routageAngularRoutes,
+  ...serviceInjection,
 ];
