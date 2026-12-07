@@ -1,0 +1,33 @@
+<div class="produit-card">
+  <img [src]="produit.urlImage" [alt]="produit.nom" />
+
+  <h3>{{ produit.nom }}</h3>
+  <p class="prix">{{ produit.prix }} €</p>
+  <p>{{ produit.description }}</p>
+
+  @if (produit.stock > 0) {
+    <p>Stock : {{ produit.stock }}</p>
+    <p>Quantité : {{ quantite }}</p>
+
+    <button (click)="Rajouter()" [disabled]="quantite >= produit.stock">+</button>
+    <button (click)="Enlever()" [disabled]="quantite <= 1">-</button>
+
+    <p>SOUS-TOTAL : {{ quantite * produit.prix }} €</p>
+
+    <button (click)="AjouterPanier()" [disabled]="quantite > produit.stock">
+      Ajouter au panier
+    </button>
+  } @else {
+    <p class="rupture">Rupture de stock</p>
+  }
+
+  <p>Panier actuel : {{ panier }} article(s)</p>
+  <p>TOTAL : {{ panier * produit.prix }} €</p>
+
+  @if (message !== '') {
+    <p class="confirmation">{{ message }}</p>
+  }
+  @if (panier != 0) {
+    <button (click)="ViderPanier()">Vider le panier</button>
+  }
+</div>

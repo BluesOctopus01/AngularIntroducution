@@ -1,0 +1,8 @@
+@if (!connected()) {
+  <h3>Vous êtes actuellement déconnecter...</h3>
+  <button (click)="ReverseValue()">Se connecter</button>
+}
+@if (connected()) {
+  <h3>Bienvenue Utilisateur !</h3>
+  <button (click)="ReverseValue()">Se déconnecter</button>
+}

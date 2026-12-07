@@ -1,0 +1,15 @@
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+button.active {
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+li {
+  padding: 5px;
+}

@@ -1,1 +1,63 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --page-background: #f3f6fb;
+  --page-text: #1e293b;
+  --accent: #1d4ed8;
+  --border: #dbe4f0;
+}
+
+body {
+  margin: 0;
+  background: var(--page-background);
+  color: var(--page-text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+app-root {
+  display: block;
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 58rem;
+  margin: clamp(1rem, 4vw, 3rem) auto;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+:where(h1, h2, h3, h4) {
+  line-height: 1.2;
+}
+
+:where(h1) {
+  margin-block: 0 1rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+}
+
+:where(a) {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+:where(a[aria-current='page']) {
+  font-weight: 700;
+}
+
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+:where(button, input, select, textarea) {
+  font: inherit;
+}
+
+:where(app-exercices li + li) {
+  margin-block-start: 0.35rem;
+}
+
+:where(app-footer footer) {
+  margin-block-start: 2rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--border);
+}

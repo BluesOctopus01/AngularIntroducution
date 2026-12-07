@@ -1,0 +1,15 @@
+<h2>Balance de cuisine</h2>
+
+<p>Masse brute : {{ masse_brut() }} g</p>
+<p>Tare : {{ tare() }} g</p>
+<p>Masse nette : {{ masse_nette() }} g</p>
+
+<button (click)="PoserBol()">Poser bol vide</button>
+
+<button (click)="PoserBolRempli()">Poser bol rempli</button>
+
+<button
+  (click)="Tarer()"
+  [disabled]="masse_brut() === tare()">
+  Tarer
+</button>

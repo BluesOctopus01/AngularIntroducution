@@ -1,0 +1,112 @@
+/* Couleur par défaut */
+.aventurier {
+  --couleur: #64748b;
+  --fond: #f1f5f9;
+
+  max-width: 420px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+/* Couleurs selon la classe */
+.guerrier {
+  --couleur: #dc2626;
+  --fond: #fef2f2;
+}
+
+.mage {
+  --couleur: #2563eb;
+  --fond: #eff6ff;
+}
+
+.archer {
+  --couleur: #16a34a;
+  --fond: #f0fdf4;
+}
+
+/* Cartes */
+.carte {
+  background-color: var(--fond);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--couleur);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Titres */
+.carte h3 {
+  margin-top: 0;
+  color: var(--couleur);
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+/* Formulaire */
+.carte label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: bold;
+}
+
+.carte input,
+.carte select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+}
+
+/* Boutons */
+.boutons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.carte button {
+  padding: 10px 14px;
+  background-color: var(--couleur);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.carte button:hover:not(:disabled) {
+  filter: brightness(0.9);
+}
+
+.carte button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.carte .reset {
+  background-color: #6b7280;
+}
+
+/* Fiche */
+.carte p {
+  margin: 10px 0;
+}
+
+.puissance {
+  margin-top: 20px !important;
+  padding: 12px;
+  background-color: var(--couleur);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 6px;
+}
+
+/* Message */
+.message {
+  color: var(--couleur);
+  font-weight: bold;
+  text-align: center;
+}

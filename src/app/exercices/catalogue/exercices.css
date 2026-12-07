@@ -1,0 +1,7 @@
+.connexion-requise {
+  margin: 0.35rem 0 0;
+  padding: 0.4rem 0.65rem;
+  border-inline-start: 3px solid var(--accent);
+  background: var(--page-background);
+  font-size: 0.875rem;
+}

@@ -1,0 +1,83 @@
+/* Carte produit */
+.produit-card {
+  width: 320px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 20px;
+
+  background-color: #f2f7fb;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+}
+
+/* Image du produit */
+.produit-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Nom du produit */
+.produit-card h3 {
+  margin: 16px 0 8px;
+  font-size: 20px;
+}
+
+/* Textes */
+.produit-card p {
+  margin: 8px 0;
+  color: #6b7280;
+}
+
+/* Prix */
+.produit-card .prix {
+  color: #1f2937;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Boutons */
+.produit-card button {
+  padding: 10px 14px;
+  margin: 8px 6px 8px 0;
+
+  background-color: #2563eb;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Survol des boutons */
+.produit-card button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+/* Boutons désactivés */
+.produit-card button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Rupture de stock */
+.produit-card .rupture {
+  color: #dc2626;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+}
+
+/* Confirmation d'ajout au panier */
+.produit-card .confirmation {
+  color: #15803d;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+  background-color: #dcfce7;
+  border-radius: 6px;
+}

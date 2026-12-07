@@ -1,0 +1,10 @@
+<h2>Mes réservations</h2>
+
+@for (reservation of reservations; track $index) {
+  <div>
+    <h3>{{ reservation.getMovie() }}</h3>
+    <p>Client : {{ reservation.getClient() }}</p>
+    <p>Total : {{ reservation.CalculerTotal() }} €</p>
+    <hr />
+  </div>
+}

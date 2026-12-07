@@ -1,0 +1,7 @@
+@if (nom !== "") {
+    <p>Bonjour, {{ nom }} !</p>
+} @else {
+    <p>Veuillez entrer votre prénom</p>
+}
+<input [(ngModel)]="nom">
+<button (click)="clear()">Effacer</button>

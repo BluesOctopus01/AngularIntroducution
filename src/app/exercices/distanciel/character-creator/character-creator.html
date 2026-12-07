@@ -1,0 +1,91 @@
+<div
+  class="aventurier"
+  [class.guerrier]="personnage.classe === Enumclasse.Guerrier"
+  [class.mage]="personnage.classe === Enumclasse.Mage"
+  [class.archer]="personnage.classe === Enumclasse.Archer"
+>
+  <div class="carte">
+    <h3>Créer votre aventurier !</h3>
+
+    <form>
+      <label for="nom">Nom</label>
+      <input
+        type="text"
+        id="nom"
+        name="nom"
+        [(ngModel)]="personnage.nom"
+        [disabled]="puissance !== 0"
+      />
+
+      <label for="classe">Classe</label>
+      <select
+        id="classe"
+        name="classe"
+        [(ngModel)]="personnage.classe"
+        [disabled]="puissance !== 0"
+      >
+        <option [value]="Enumclasse.None">-- Choisir une classe --</option>
+        <option [value]="Enumclasse.Guerrier">Guerrier</option>
+        <option [value]="Enumclasse.Mage">Mage</option>
+        <option [value]="Enumclasse.Archer">Archer</option>
+      </select>
+
+      <label for="niveau">Niveau (1-100)</label>
+      <input
+        type="number"
+        id="niveau"
+        name="niveau"
+        min="1"
+        max="100"
+        [(ngModel)]="personnage.niveau"
+        [disabled]="puissance !== 0"
+      />
+
+      <div class="boutons">
+        <button type="button" (click)="CreerPersonnage()" [disabled]="Desactiver()">
+          Créer le personnage
+        </button>
+
+        <button type="button" class="reset" (click)="ResetForm()">Réinitialiser</button>
+      </div>
+    </form>
+
+    <p class="message">{{ message }}</p>
+  </div>
+
+  <div class="carte">
+    <h3>Fiche de personnage</h3>
+
+    <p>
+      Nom : <strong>{{ personnage.nom }}</strong>
+    </p>
+    <p>
+      Classe : <strong>{{ personnage.classe }}</strong>
+    </p>
+    <p>
+      Niveau : <strong>{{ personnage.niveau }}</strong>
+    </p>
+    <p>
+      PV : <strong>{{ personnage.pv }}</strong>
+    </p>
+    <p>
+      Force : <strong>{{ personnage.force }}</strong>
+    </p>
+
+    <p class="puissance">Puissance actuelle : {{ puissance }}</p>
+  </div>
+
+  <div class="carte">
+    <h3>Triche</h3>
+
+    <label for="force">Modifier la force</label>
+    <input
+      type="number"
+      id="force"
+      min="0"
+      max="1000"
+      [(ngModel)]="personnage.force"
+      (ngModelChange)="Tricher()"
+    />
+  </div>
+</div>

@@ -1,0 +1,6 @@
+<h3>Compteur</h3>
+<div>
+    <h1>{{compteur}}</h1>
+    <button (click)= "AddOne()">+1</button>
+    <button (click) = "SubOne()" [disabled] = "compteur <= 0">-1</button>
+</div>

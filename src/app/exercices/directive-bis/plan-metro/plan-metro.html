@@ -1,0 +1,19 @@
+<h2>Plan de métro</h2>
+
+<div>
+  @for (ligne of lignes; track ligne.id) {
+    <button (click)="selectionnerLigne(ligne)" [class.active]="ligneSelectionnee?.id === ligne.id">
+      {{ ligne.nom }}
+    </button>
+  }
+</div>
+
+<h3>Stations</h3>
+
+@if (ligneSelectionnee; as ligne) {
+  <ul>
+    @for (station of ligne.stations; track station.id) {
+      <li>{{ $index + 1 }}. {{ station.nom }}</li>
+    }
+  </ul>
+}
