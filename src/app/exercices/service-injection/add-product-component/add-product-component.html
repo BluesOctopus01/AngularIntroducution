@@ -1,0 +1,35 @@
+<form [formRoot]="productForm">
+  <div>
+    <label for="product-title">Titre</label>
+    <input type="text" id="product-title" [formField]="productForm.title" />
+    @if (productForm.title().touched() && productForm.title().invalid()) {
+      @for (error of productForm.title().errors(); track $index) {
+        <p class="error">{{ error.message }}</p>
+      }
+    }
+  </div>
+
+  <div>
+    <label for="product-price">Prix</label>
+    <input type="number" step="0.01" id="product-price" [formField]="productForm.price" />
+    @if (productForm.price().touched() && productForm.price().invalid()) {
+      @for (error of productForm.price().errors(); track $index) {
+        <p class="error">{{ error.message }}</p>
+      }
+    }
+  </div>
+
+  <div>
+    <label for="product-description">Description</label>
+    <textarea id="product-description" [formField]="productForm.description"></textarea>
+    @if (productForm.description().touched() && productForm.description().invalid()) {
+      @for (error of productForm.description().errors(); track $index) {
+        <p class="error">{{ error.message }}</p>
+      }
+    }
+  </div>
+
+  <button type="submit" [disabled]="productForm().invalid() || productForm().submitting()">
+    Ajouter
+  </button>
+</form>

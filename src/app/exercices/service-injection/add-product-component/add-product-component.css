@@ -1,0 +1,34 @@
+form {
+  display: grid;
+  gap: 1rem;
+  max-width: 28rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+}
+
+textarea {
+  min-height: 5rem;
+  resize: vertical;
+}
+
+.error {
+  margin: 0.25rem 0 0;
+  color: #b91c1c;
+}
+
+button {
+  justify-self: start;
+}

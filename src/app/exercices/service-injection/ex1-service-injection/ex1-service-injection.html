@@ -1,7 +1,16 @@
+<h1>Produits</h1>
+
 @if (productService.products.hasValue()) {
-  @for (product of productService.products.value().products; track product.id) {
-    <p>{{ product.title }} - {{ product.price }} €</p>
-  } @empty {
-    <p>Aucun produit disponible</p>
-  }
+  <ul>
+    @for (product of productService.products.value().products; track product.id) {
+      <li>
+        <span>{{ product.title }}</span>
+        <span class="price">{{ product.price }} €</span>
+      </li>
+    } @empty {
+      <li>Aucun produit disponible.</li>
+    }
+  </ul>
+} @else {
+  <p role="status">Chargement des produits…</p>
 }

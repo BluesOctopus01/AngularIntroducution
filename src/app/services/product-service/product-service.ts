@@ -1,6 +1,6 @@
 import { httpResource } from '@angular/common/http';
 import { Injectable } from '@angular/core';
-import { ProductResponse } from '../../exercices/interface/product-response';
+import { ProductResponse } from '../../interface/product-response';
 
 @Injectable({
   providedIn: 'root',
