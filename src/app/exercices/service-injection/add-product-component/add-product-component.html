@@ -32,4 +32,8 @@
   <button type="submit" [disabled]="productForm().invalid() || productForm().submitting()">
     Ajouter
   </button>
+
+  @if (productForm().submitting()) {
+    <p class="success-message" role="status">Ajout en cours…</p>
+  }
 </form>

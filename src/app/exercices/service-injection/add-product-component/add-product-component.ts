@@ -18,19 +18,18 @@ import { ProductComponentService } from '../../../services/product-component-ser
 })
 export class AddProductComponent {
   private readonly productService = inject(ProductComponentService);
+  protected readonly produitAjoute = signal(false);
 
   model = signal({
     title: '',
     price: 0,
     description: '',
   });
-
   productForm = form(
     this.model,
     (schema) => {
       required(schema.title, { message: 'Le titre est obligatoire.' });
       minLength(schema.title, 3, { message: 'Le titre doit contenir au moins 3 caractères.' });
-      
 
       required(schema.price, { message: 'Le prix est obligatoire.' });
       min(schema.price, 0.01, { message: 'Le prix doit être d’au moins 0,01 €.' });
@@ -43,7 +42,16 @@ export class AddProductComponent {
     {
       submission: {
         action: async () => {
-          console.log(await this.productService.addProduct(this.model()));
+          this.produitAjoute.set(false);
+          await this.productService.addProduct(this.model());
+
+          this.productForm().reset({
+            title: '',
+            price: 0,
+            description: '',
+          });
+
+          this.produitAjoute.set(true);
         },
       },
     },
