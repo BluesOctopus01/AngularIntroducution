@@ -1,0 +1,21 @@
+@if (chargement()) {
+  <p role="status">Chargement en cours…</p>
+} @else {
+  <ul>
+    @for (tache of listTodos(); track tache.id) {
+      <li>
+        <label>
+          <input
+            #caseTache
+            type="checkbox"
+            [checked]="tache.completed"
+            (change)="modifierEtat(tache.id, caseTache.checked)"
+          />
+          {{ tache.todo }}
+        </label>
+      </li>
+    } @empty {
+      <li>Aucune tâche à afficher.</li>
+    }
+  </ul>
+}
