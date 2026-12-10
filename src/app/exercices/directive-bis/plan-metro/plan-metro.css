@@ -1,13 +1,13 @@
-button {
-  padding: 10px 20px;
-  margin: 5px;
-  cursor: pointer;
+.lignes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
-button.active {
-  background-color: #2563eb;
-  color: white;
-  font-weight: bold;
+button[aria-pressed='false'] {
+  border-color: var(--border);
+  background: var(--page-background);
+  color: var(--page-text);
 }
 
 li {

@@ -1,12 +1,10 @@
 /* Couleur par défaut */
 .aventurier {
   --couleur: #64748b;
-  --fond: #f1f5f9;
+  --fond: var(--page-background);
 
   max-width: 420px;
   margin: 30px auto;
-  font-family: Arial, sans-serif;
-  color: #1f2937;
 }
 
 /* Couleurs selon la classe */
@@ -30,16 +28,15 @@
   background-color: var(--fond);
   padding: 20px;
   margin-bottom: 20px;
-  border-radius: 12px;
+  border-radius: var(--panel-radius);
   border: 1px solid var(--couleur);
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
 }
 
 /* Titres */
 .carte h3 {
   margin-top: 0;
   color: var(--couleur);
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid var(--border);
   padding-bottom: 10px;
 }
 
@@ -53,40 +50,20 @@
 .carte input,
 .carte select {
   width: 100%;
-  box-sizing: border-box;
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  background-color: white;
 }
 
 /* Boutons */
 .boutons {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   margin-top: 20px;
 }
 
-.carte button {
-  padding: 10px 14px;
-  background-color: var(--couleur);
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-.carte button:hover:not(:disabled) {
-  filter: brightness(0.9);
-}
-
-.carte button:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-
 .carte .reset {
-  background-color: #6b7280;
+  border-color: var(--border);
+  background-color: #fff;
+  color: var(--page-text);
 }
 
 /* Fiche */
@@ -101,7 +78,7 @@
   color: white;
   font-weight: bold;
   text-align: center;
-  border-radius: 6px;
+  border-radius: var(--control-radius);
 }
 
 /* Message */

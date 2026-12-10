@@ -3,6 +3,11 @@
   --page-text: #1e293b;
   --accent: #1d4ed8;
   --border: #dbe4f0;
+  --control-radius: 0.5rem;
+  --panel-radius: 0.75rem;
+  --error: #b91c1c;
+  --success: #166534;
+  --success-background: #f0fdf4;
 }
 
 body {
@@ -50,6 +55,39 @@ app-root {
 
 :where(button, input, select, textarea) {
   font: inherit;
+}
+
+:where(button) {
+  padding: 0.5rem 0.875rem;
+  border: 1px solid transparent;
+  border-radius: var(--control-radius);
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+:where(button:hover:not(:disabled)) {
+  filter: brightness(0.85);
+}
+
+:where(button:disabled) {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+:where(input:not([type]), input[type='text'], input[type='number'], select, textarea) {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--control-radius);
+  background: #fff;
+  color: inherit;
+}
+
+:where(input[type='checkbox']) {
+  accent-color: var(--accent);
 }
 
 :where(app-exercices li + li) {

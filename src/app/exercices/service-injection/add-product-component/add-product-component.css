@@ -12,11 +12,7 @@ label {
 
 input,
 textarea {
-  box-sizing: border-box;
   width: 100%;
-  padding: 0.5rem;
-  border: 1px solid var(--border);
-  border-radius: 0.25rem;
 }
 
 textarea {
@@ -26,7 +22,7 @@ textarea {
 
 .error {
   margin: 0.25rem 0 0;
-  color: #b91c1c;
+  color: var(--error);
 }
 
 button {
@@ -37,7 +33,7 @@ button {
   margin: 0;
   padding: 0.5rem 0.75rem;
   border: 1px solid #86efac;
-  border-radius: 0.25rem;
-  background-color: #f0fdf4;
-  color: #166534;
+  border-radius: var(--control-radius);
+  background-color: var(--success-background);
+  color: var(--success);
 }

@@ -5,12 +5,9 @@
   box-sizing: border-box;
   padding: 20px;
 
-  background-color: #f2f7fb;
-  border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-
-  color: #1f2937;
-  font-family: Arial, sans-serif;
+  background-color: var(--page-background);
+  border: 1px solid var(--border);
+  border-radius: var(--panel-radius);
 }
 
 /* Image du produit */
@@ -18,7 +15,7 @@
   width: 100%;
   height: 180px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: var(--control-radius);
 }
 
 /* Nom du produit */
@@ -30,43 +27,22 @@
 /* Textes */
 .produit-card p {
   margin: 8px 0;
-  color: #6b7280;
 }
 
 /* Prix */
 .produit-card .prix {
-  color: #1f2937;
   font-size: 20px;
   font-weight: bold;
 }
 
 /* Boutons */
 .produit-card button {
-  padding: 10px 14px;
   margin: 8px 6px 8px 0;
-
-  background-color: #2563eb;
-  color: white;
-
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-/* Survol des boutons */
-.produit-card button:hover:not(:disabled) {
-  background-color: #1d4ed8;
-}
-
-/* Boutons désactivés */
-.produit-card button:disabled {
-  background-color: #9ca3af;
-  cursor: not-allowed;
 }
 
 /* Rupture de stock */
 .produit-card .rupture {
-  color: #dc2626;
+  color: var(--error);
   font-weight: bold;
   text-align: center;
   padding: 12px;
@@ -74,10 +50,10 @@
 
 /* Confirmation d'ajout au panier */
 .produit-card .confirmation {
-  color: #15803d;
+  color: var(--success);
   font-weight: bold;
   text-align: center;
   padding: 10px;
-  background-color: #dcfce7;
-  border-radius: 6px;
+  background-color: var(--success-background);
+  border-radius: var(--control-radius);
 }

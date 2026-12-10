@@ -1,8 +1,12 @@
 <h2>Plan de métro</h2>
 
-<div>
+<div class="lignes">
   @for (ligne of lignes; track ligne.id) {
-    <button (click)="selectionnerLigne(ligne)" [class.active]="ligneSelectionnee?.id === ligne.id">
+    <button
+      type="button"
+      (click)="selectionnerLigne(ligne)"
+      [attr.aria-pressed]="ligneSelectionnee?.id === ligne.id"
+    >
       {{ ligne.nom }}
     </button>
   }

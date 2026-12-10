@@ -20,6 +20,5 @@ label {
 
 input[type='checkbox'] {
   margin: 0;
-  accent-color: var(--accent);
 }
 
