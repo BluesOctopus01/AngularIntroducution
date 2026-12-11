@@ -1,1 +1,5 @@
-<p>product-card-component works!</p>
+<button type="button" (click)="productSelected.emit(product().id)">
+  <img [src]="product().thumbnail" alt="" width="120" />
+  <span>{{ product().title }}</span>
+  <span>Prix {{ product().price }}</span>
+</button>

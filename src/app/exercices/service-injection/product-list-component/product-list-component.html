@@ -1,9 +1,18 @@
-<div>
+<div class="product-grid">
   @for (product of productList(); track product.id) {
     <article>
-      <img [src]="product.thumbnail" [alt]="product.title" width="120" loading="lazy" />
-      <h3>{{ product.title }}</h3>
-      <p>Prix {{ product.price }}</p>
+      <app-product-card-component
+        [product]="product"
+        (productSelected)="selectionnerProduit($event)"
+      />
     </article>
   }
 </div>
+
+@if (produitSelectionne(); as produit) {
+  <section>
+    <h2>{{ produit.title }}</h2>
+    <img [src]="produit.thumbnail" [alt]="produit.title" width="160" />
+    <p>Prix {{ produit.price }}</p>
+  </section>
+}

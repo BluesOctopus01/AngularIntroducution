@@ -1,0 +1,24 @@
+.product-list-title {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 1rem;
+}
+
+.product-grid article {
+  display: grid;
+  border: 1px solid #ddd;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.product-grid article:hover {
+  background-color: #eef4fa;
+  transform: translateY(-3px);
+}
