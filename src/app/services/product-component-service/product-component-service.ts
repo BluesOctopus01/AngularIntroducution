@@ -22,9 +22,9 @@ export class ProductComponentService {
       this.http.patch<Todo>(`https://dummyjson.com/todos/${id}`, { completed }),
     );
   }
-  async getProducts(): Promise<ProductCardsResponse> {
+  async getProducts(): Promise<ProductCard[]> {
     const response = await firstValueFrom(
-      this.http.get<{ products: ProductCardsResponse }>('https://dummyjson.com/products?limit=10'),
+      this.http.get<ProductCardsResponse>('https://dummyjson.com/products?limit=10'),
     );
     return response.products;
   }

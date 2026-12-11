@@ -1,1 +1,9 @@
-<p>product-list-component works!</p>
+<div>
+  @for (product of productList(); track product.id) {
+    <article>
+      <img [src]="product.thumbnail" [alt]="product.title" width="120" loading="lazy" />
+      <h3>{{ product.title }}</h3>
+      <p>Prix {{ product.price }}</p>
+    </article>
+  }
+</div>
