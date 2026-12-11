@@ -4,3 +4,6 @@ export interface ProductCard {
   price: number;
   thumbnail: string;
 }
+export interface ProductCardsResponse {
+  products: ProductCard[];
+}

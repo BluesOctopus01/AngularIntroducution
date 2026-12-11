@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
+import { ProductCard } from '../../../interface/product-card';
 
 @Component({
   imports: [],
@@ -6,4 +7,11 @@ import { Component } from '@angular/core';
   styleUrl: './product-card-component.css',
   templateUrl: './product-card-component.html',
 })
-export class ProductCardComponent {}
+export class ProductCardComponent {
+  readonly product = signal<ProductCard>;
+
+  productSelected(produit: ProductCard) {
+    return produit.id;
+  }
+  
+}
