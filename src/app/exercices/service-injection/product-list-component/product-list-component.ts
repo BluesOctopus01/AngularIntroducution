@@ -19,11 +19,10 @@ export class ProductListComponent implements OnInit {
   readonly produitSelectionne = signal<ProductCard | null>(null);
 
   async chargerProduits(): Promise<void> {
-    const products = await this.productService.getProducts();
-    this.productList.set(products);
+    this.productList.set(await this.productService.getProducts());
   }
+
   async selectionnerProduit(id: number): Promise<void> {
-    const produit = await this.productService.getProduct(id);
-    this.produitSelectionne.set(produit);
+    this.produitSelectionne.set(await this.productService.getProduct(id));
   }
 }
